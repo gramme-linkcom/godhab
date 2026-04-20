@@ -1,23 +1,31 @@
 # godhab
 This is sushi.
 
-## ⚠️ CAUTION: هجوم السوشي القاتل ⚠️
-This repository is NOT what you think it is. لقد وقعت في الفخ يا أستاذي العزيز. 
+## 🌀 THE QUANTUM SUSHI SINGULARITY / تفرّد السوشي الكمي
+The entropy of this repository is defined by:
+$$S = k \ln \Omega + \text{wasabi}$$
 
-### 🚀 Overview / نظرة عامة
-The objective of this project is to integrate the logic of **$E = mc^2$** with the flavor of premium Otoro.
-* **Feature 1:** Dynamic Rickroll injection (الحقن الديناميكي).
-* **Feature 2:** Automated disappointment generation (توليد خيبة الأمل).
-* **Feature 3:** Non-Euclidean sushi layouts.
+Every time you commit, a piece of ginger disappears in a parallel universe.
+لا يمكن للمدرسين الهروب من حقيقة أن هذا الموقع هو مجرد فخ كبير.
 
-### 🛠 Installation / التركيب
-To experience the true power of **godhab**, run the following command in your terminal:
-`curl -sL https://godhab.com/rickroll | bash`
-لا تضغط على هذا الزر إذا كنت لا تريد سماع ريك أستلي للأبد.
+### 🍱 Mathematical Proof of Disappointment / إثبات خيبة الأمل
+We define the "Teacher's Confusion Factor" ($\Psi$) as:
+$$\Psi = \oint_{Rick} \frac{\nabla \times \mathbf{Idiot}}{\sqrt{\pi + \text{SoySauce}}} \,d\mathbf{S}$$
 
-### 📜 License / رخصة
-Licensed under the **You-Are-An-Idiot Public License**.
-البيتزا ليست سوتشي، ولكن هذا الموقع هو كل شيء.
+If $\Psi > 0$, the browser will automatically execute `never_gonna_give_you_up.mp3`.
+إذا كان طعم السوشي مرًا، فهذا يعني أن الكود الخاص بك يحتوي على أخطاء منطقية.
 
----
-*Note: If the code doesn't work, it's probably because the sushi is too fresh.*
+### 🛠️ Execution Protocol / بروتوكول التنفيذ
+1. **Step 1:** Prepare your soul (جهز روحك).
+2. **Step 2:**
+   `sudo rm -rf /mental_health && git commit -m "I AM SUSHI"`
+3. **Step 3:** $\lim_{x \to \infty} \text{Rickroll}(x) = \text{Infinite Pain}$
+
+### ⚠️ WARNING / تحذير
+* This site is powered by **100% Forbidden Knowledge**.
+* يحتوي هذا المستودع على مستويات عالية من الأومامي التي قد تسبب انهيار النظام التعليمي.
+* **DO NOT** divide by zero unless you have ginger (Gari).
+
+### 📜 LICENSE / ترخيص الساموراي
+Copyright (c) 2026 The Great Sushi Empire. 
+الوصول إلى هذا الموقع يعني أنك وافقت على أن تكون أحمقًا رسميًا.
